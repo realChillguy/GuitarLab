@@ -6,16 +6,44 @@ GuitarLab 是一款 Windows 桌面乐理练习软件，提供五种专项训练�
 
 这是我为日常吉他练习制作的工具，也是我在 Codex 协助下完成的第一个编程项目。
 
+## 安装与启动（Windows）
+
+### 免安装版 · Windows x64
+
+1. 打开 GitHub 仓库首页的 **Releases**，在最新版本的 **Assets** 下下载 `GuitarLab.exe`。
+2. 将文件放到常用文件夹，双击即可运行。无需安装 Python，也不用下载源码。
+
+练习记录和设置保存在 `%LOCALAPPDATA%\GuitarLab\progress.json`。更新时关闭程序，用新版 EXE 替换旧文件即可。
+
+如果 Releases 中还没有 EXE，可按下方步骤运行源码。**Code → Download ZIP** 下载的是源码包。
+
+### 从源码运行
+
+1. **安装 Python。** 从 [Python 官网](https://www.python.org/downloads/windows/) 安装 Python 3.10 或更高版本。若安装器提供 **Add python.exe to PATH**，请勾选，并保留 Tcl/Tk 组件。已有可用的 Python 可跳过此步。
+2. **下载项目。** 在 GitHub 仓库首页点击绿色 **Code → Download ZIP**。右键点击下载的 ZIP 文件，选择「全部解压」。
+3. **启动 GuitarLab。** 打开解压后包含 `app.py` 的文件夹，双击 `启动 GuitarLab.bat`。出现 CAGED 指板界面即表示启动成功。以后直接双击该文件即可。
+
+<details>
+<summary>源码版无法启动，或提示找不到 Python？</summary>
+
+在包含 `app.py` 的文件夹中，点击文件资源管理器地址栏，输入 `cmd` 并按回车。依次运行以下命令，查看版本和报错信息。
+
+```bat
+python --version
+python app.py
+```
+
+- 若找不到 `python` 或弹出 Microsoft Store，尝试 `py app.py`。若两个命令都不可用，检查 Python 安装和 PATH 设置，重新打开命令行再试。
+- 若提示缺少 `tkinter`，请在 Python 安装器中添加 Tcl/Tk 组件。
+- 若提示找不到 `app.py`，确认已完整解压，并进入包含该文件的目录。
+
+</details>
+
+默认进入 CAGED。点击左上角 **☰** 切换专项训练，右上角可调整练习设置。
+
 | CAGED · 学习图解 | CAGED · 根音定位问答 |
 | :---: | :---: |
 | ![C 大三和弦的根音、三音和五音在指板上的位置](CAGED教学预览.png) | ![隐藏指板标记后，根据指型判断第 5 弦的根音位置](界面预览.png) |
-
-## 启动
-
-1. 安装 [Python 3.10 或更高版本](https://www.python.org/downloads/windows/)，确保包含 Tcl/Tk，并将 Python 加入 PATH。
-2. 选择 **Code → Download ZIP**，解压后双击 `启动 GuitarLab.bat`，或在项目目录运行 `python app.py`。
-
-默认进入 CAGED。点击左上角 **☰** 切换专项训练，右上角可调整练习设置。
 
 ## 练琴计划
 

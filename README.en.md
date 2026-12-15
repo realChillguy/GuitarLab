@@ -8,17 +8,44 @@ I built GuitarLab for my own daily practice. It’s my first programming project
 
 **The app is in Simplified Chinese.** This guide includes the Chinese menu labels so you can match them to the controls on screen.
 
+## Installation and launch (Windows)
+
+### Standalone app · Windows x64
+
+1. Open **Releases** on the GitHub repository page. Under **Assets** in the latest release, download `GuitarLab.exe`.
+2. Save the file in a folder of your choice and double-click it. No Python installation or source files are required.
+
+GuitarLab saves progress and settings in `%LOCALAPPDATA%\GuitarLab\progress.json`. To update, close the app and replace the old EXE with the new one.
+
+If no EXE is available yet, follow the instructions below. **Code → Download ZIP** downloads the source code.
+
+### Run from source
+
+1. **Install Python.** Download [Python 3.10 or later for Windows](https://www.python.org/downloads/windows/). If the installer offers **Add python.exe to PATH**, select it. Include Tcl/Tk. Skip this step if you already have a compatible installation.
+2. **Download GuitarLab.** On the repository home page, select **Code → Download ZIP**. Right-click the ZIP file and choose **Extract All**.
+3. **Launch the app.** Open the extracted folder containing `app.py` and double-click `启动 GuitarLab.bat`. The CAGED fretboard should appear. Use the same file to launch GuitarLab next time.
+
+<details>
+<summary>Trouble running from source or finding Python?</summary>
+
+In the folder containing `app.py`, type `cmd` in the File Explorer address bar and press Enter. Run these commands one at a time to check the Python version and see any errors.
+
+```bat
+python --version
+python app.py
+```
+
+- If Windows cannot find `python` or opens the Microsoft Store, try `py app.py`. If neither command works, check your Python installation and PATH, then open a new command prompt.
+- If `tkinter` is missing, add Tcl/Tk through the Python installer.
+- If Python cannot find `app.py`, extract the entire ZIP and open the folder containing that file.
+
+</details>
+
+GuitarLab opens in the CAGED module. Use **☰** in the upper left to switch modules and **练习设置** in the upper right to adjust the exercise settings.
+
 | CAGED · Study the shape | CAGED · Find the root |
 | :---: | :---: |
 | ![The root, third and fifth of a C major chord marked on the fretboard](CAGED教学预览.png) | ![A quiz asking where the root falls on the fifth string, with the fretboard markers hidden](界面预览.png) |
-
-## Getting started
-
-1. Install [Python 3.10 or later for Windows](https://www.python.org/downloads/windows/). Include Tcl/Tk and add Python to your PATH.
-2. On GitHub, select **Code → Download ZIP** and extract the archive.
-3. Double-click `启动 GuitarLab.bat` or run `python app.py` from the project folder.
-
-GuitarLab opens in the CAGED module. Use **☰** in the upper left to switch modules and **练习设置** in the upper right to adjust the exercise settings.
 
 ## Practice plans (练琴计划)
 
